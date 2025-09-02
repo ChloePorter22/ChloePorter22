@@ -1,7 +1,7 @@
 # Welcome
 Welcome to my personal repository! 👋
 
-#About Me
+## About Me
 My name's Chloe Porter
 I am currently using this for exercises and labs in Business Systems Application Development.
 <!--
