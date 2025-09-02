@@ -1,5 +1,9 @@
-## Hi there 👋
+# Welcome
+Welcome to my personal repository! 👋
 
+#About Me
+My name's Chloe Porter
+I am currently using this for exercises and labs in Business Systems Application Development.
 <!--
 **ChloePorter22/ChloePorter22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
